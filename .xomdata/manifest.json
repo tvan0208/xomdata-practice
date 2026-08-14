@@ -1,1 +1,8 @@
-{}
+{
+  "practice/sql/easy/easy-isnull-002/solution.sql": "e7c15b0213c11335190a0fb6634f7e61ba7a96ec909514ac7447c8adacdf2c32",
+  "practice/sql/easy/easy-like-001/solution.sql": "2149e78f49b7ecf0be2b5d5c65acf5f0c88910f520d425d285f065aec818f99b",
+  "practice/sql/easy/easy-limit-001/solution.sql": "8b43fcb49c1c6ddc51ae2182b9f6adfade3fe083289c60a53d80e4f2e5ddf044",
+  "practice/sql/easy/easy-limit-002/solution.sql": "a21a5cc8367a23f35307b99277c48088eff0a313b9250b5e06aed4b0e72880bf",
+  "practice/sql/easy/easy-limit-004/solution.sql": "9f7eb9934742e1460f5b7b55f809262ae7f24d924db19ff46af05e701b99ce8e",
+  "practice/sql/easy/easy-select-001/solution.sql": "c5af13170603ed444add1edc772821cc92f781d729d946b62f10d220d7fa9b40"
+}
